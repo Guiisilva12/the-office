@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Goldman:wght@400;700&display=swap'); /*fonte para o titulo e parágrafo*/
+
+/*reset  basico*/
+*{
+    box-sizing: border-box; /*ativa o box model*/
+    margin: 0%; /*margem externa*/
+    padding:0%; /*espaçamento interno*/
+}
+
+body{ /*mexo em tudo o que está no meu body*/
+    text-align: center; /*troca o lugar do meu texto*/
+    background-color: #72BDDD; /*muda a cor do fundo*/
+}
+
+header{ /*mexo em todo o meu header*/
+    color:#C60000; /*muda a cor da letra*/
+    padding: 20px; 
+    font-family :"Goldman", sans-serif; /*altera a familia de fonte*/
+    font-weight: 400; /*expressura da font*/
+    font-style: normal; /*estilo da fonte*/
+}
+
+nav a{ /*mexo exatamente nos links que estão no meu nav*/
+    text-decoration: none; /*tira a decoração do texto (sublinhado debaixo do texto)*/
+    color: #EEEEEE; /*altera a cor da fonte*/
+    display: inline-block; /*deixa os ítens lado a lado*/ /*inline: espaçamento do tamanho do texto; block: tamanho da tela toda (bloco todo)*/
+    margin: 15px;
+    padding: 10px 20px;
+    background-color: #191919;
+    border-radius: 10px; /*arredonda a borda*/
+}
+
+nav a:hover{ /*o a:hover faz com que quando eu passar o mouse em cima dos meus links do nav, eles troquem de cor ou interajam com o usuário*/
+    background-color: #EEEEEE;
+    color: #191919;
+}
+
+/*tbm da para alterar a cor do nav
+só usar: 
+nav{
+    background-color:
+    width:
+    heigth:
+}*/
+
+.card{ /*article dos cards de personagens*/
+    display: inline-block; 
+    width:300px; /*largura*/
+    margin: 15px;
+    padding: 10px;
+    background-color: #191919;
+    color: #EEEEEE;
+    border-radius: 10px;
+    text-align: center; 
+}
+
+.card img{
+    width: 100%;
+    height: 200px; /*altura*/
+    border-radius: 8px;
+    object-fit: cover; /*ajusta a imagem sem distocer*/
+}
+
+#personagens{
+    background-image: url(./IMAGEM/banner3.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:center;    
+    /*
+        - alterar o tamanho da imagem - background-size = cover (estica a imagem para ela caber na tela toda), contain (deixa a imagem do tamanho que ela é);
+        - não repetir a imagem várias vezes - background-repeat:no-repeat;
+        - mudar posição da imagem - background-position 
+    */
+}
+
+#personagens h2{
+    font-family: "DM Mono", monospace;
+    font-weight: 500;
+    font-style: normal;
+    padding: 20px;
+    color: #EEEEEE;
+}
+
+#seção-temporadas{
+    margin-top: 30px;
+    background-color: #EEEEEE;
+    padding: 15px;
+}
+.temporadas{
+    display: inline-block; /*ativa o display para os cards*/
+    width: 560px; /*largura*/
+    height:300px; /*altura*/
+    border-radius: 10px; /*arredondar bordas*/
+    padding-top: 20px; 
+    background-color: #191919;
+    color: #EEEEEE;
+    margin: 10px;
+    padding: 15px;
+}
+
+#seção-temporadas img{
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
